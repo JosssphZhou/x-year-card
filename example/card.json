@@ -1,0 +1,17 @@
+{
+  "handle": "nova_demo",
+  "name": "Nova",
+  "year": 2026,
+  "fromMonth": 1,
+  "toMonth": 12,
+  "metrics": {
+    "impressions": 3582000,
+    "likes": 32410,
+    "bookmarks": 14780,
+    "reposts": 3604,
+    "replies": 2286,
+    "shares": 1690,
+    "profileVisits": 24480
+  },
+  "portrait": { "centerX": 0.65, "top": 0.068, "height": 0.62 }
+}
