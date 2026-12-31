@@ -46,7 +46,9 @@ test('reject opaque and empty inputs', async () => {
 test('English recap uses the actual range and compact international units', async () => {
   const d = validate({ ...demo, language: 'en', fromMonth: 10 })
   assert.equal(period(d), 'OCT-DEC 2026 (3 MONTHS)')
-  assert.equal(number(3582000, 'en'), '3.582M')
+  assert.equal(number(3582000, 'en'), '3.6M')
+  assert.equal(number(4250000, 'en'), '4.3M')
+  assert.equal(number(999950, 'en'), '1M')
   assert.equal(number(18000, 'en'), '18K')
   assert.equal(number(1234, 'en'), '1,234')
   assert.throws(() => validate({ ...demo, language: 'unknown' }))

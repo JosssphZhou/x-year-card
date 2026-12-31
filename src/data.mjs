@@ -54,8 +54,8 @@ export function placement(options) {
 export function number(v, language = 'zh') {
   if (v < 10000) return v.toLocaleString('en-US')
   if (language === 'en') {
-    const [scale, suffix] = v >= 1e9 ? [1e9, 'B'] : v >= 1e6 ? [1e6, 'M'] : [1e3, 'K']
-    return Number((v / scale).toFixed(3)) + suffix
+    const [scale, suffix] = v >= 999950000 ? [1e9, 'B'] : v >= 999950 ? [1e6, 'M'] : [1e3, 'K']
+    return Math.round(v / (scale / 10)) / 10 + suffix
   }
   const unit = v >= 100000000 ? 100000000 : 10000
   return String(Math.round(v / (unit / 10)) / 10) + (unit === 10000 ? '万' : '亿')
